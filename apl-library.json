@@ -1,20 +1,20 @@
 {
-  "name": "nagisa",
-  "package": "nagisa",
-  "version": "1.0.0",
-  "title": "مكتبة nagisa — مكتبة nagisa للغة APL للغة APL",
-  "description": "مكتبة nagisa للغة APL. كلمات عربية للغة APL تلف حزمة nagisa.",
-  "entry": "nagisa_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nagisa"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nagisa"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nagisa"
+ "name": "nagisa",
+ "package": "nagisa",
+ "version": "1.0.0",
+ "title": "مكتبة nagisa للغة APL",
+ "description": "مكتبة nagisa للغة APL. كلمات عربية للغة APL تلف حزمة nagisa.",
+ "entry": "nagisa_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nagisa"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nagisa"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nagisa"
 }
